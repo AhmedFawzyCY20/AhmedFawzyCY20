@@ -2,11 +2,11 @@
 
 <h1>Welcome to my humble abode in the Digital World..</h1> 
 
-<img src = 'https://github.com/MarikIshtar007/MarikIshtar007/blob/master/images/matrix.gif' alt = 'Awesome Matrix Code' align='right'/>
+<img src='https://github.com/MarikIshtar007/MarikIshtar007/blob/master/images/matrix.gif' alt='Awesome Matrix Code' align='right'/>
 
-[![Linkedin Badge](https://img.shields.io/badge/-YOUR_LINKEDIN_USERNAME-blue?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/YOUR_LINKEDIN_USERNAME)](https://www.linkedin.com/in/YOUR_LINKEDIN_USERNAME) [![Gmail Badge](https://img.shields.io/badge/-YOUR_EMAIL@gmail.com-c14438?style=flat-square&logo=Gmail&logoColor=white&link=mailto:YOUR_EMAIL@gmail.com)](mailto:YOUR_EMAIL@gmail.com) [![GitHub Badge](https://img.shields.io/badge/-YOUR_GITHUB_USERNAME-181717?style=flat-square&logo=GitHub&logoColor=white&link=https://github.com/YOUR_GITHUB_USERNAME)](https://github.com/YOUR_GITHUB_USERNAME)
-
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME" alt="YOUR_GITHUB_USERNAME" /> </p>
+[![Instagram](https://img.shields.io/badge/-Instagram-E4405F?style=flat-square&logo=Instagram&logoColor=white)](https://www.instagram.com/ahmed_fawzy_006)
+[![Facebook](https://img.shields.io/badge/-Facebook-1877F2?style=flat-square&logo=Facebook&logoColor=white)](https://www.facebook.com/share/1AEoHMbQmh/)
+[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0077B5?style=flat-square&logo=Linkedin&logoColor=white)](https://www.linkedin.com/in/YOUR_LINKEDIN_USERNAME)
 
 <div style="text-align: right">There are 10 types of people in the world. Those who get Binary and those who don't.. </div>
 
@@ -16,14 +16,12 @@
 * Cybersecurity
 * Network Simulation (Cisco Packet Tracer)
 
-<img src = "https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact">
-
 ## Programming Languages
-<img src = 'https://github.com/MarikIshtar007/MarikIshtar007/blob/master/images/cpp.svg' width='30' alt='C++'/>
+<img src='https://github.com/MarikIshtar007/MarikIshtar007/blob/master/images/cpp.svg' width='30' alt='C++'/>
 
 ## Tools & Technologies I Use
 * **Cisco Packet Tracer** (Network Topology Design, Routing & Switching Labs)
-<img src = 'https://github.com/MarikIshtar007/MarikIshtar007/blob/master/images/git.svg' width='30' alt='Git'/>
+<img src='https://github.com/MarikIshtar007/MarikIshtar007/blob/master/images/git.svg' width='30' alt='Git'/>
 
 ## Who am I?
 ```python
@@ -37,6 +35,14 @@ class WhoAmI:
     hands_on_tools = [
         'Cisco Packet Tracer'
     ]
+
+    def get_location(self):
+        return 'Egypt'
+
+    def ambitions(self):
+        master_networking()
+        build_cybersecurity_skills()
+        keep_learning_and_practicing()    ]
 
     def get_location(self):
         return 'Egypt'
